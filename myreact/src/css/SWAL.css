@@ -1,0 +1,9 @@
+
+.swalform {
+    border-radius: 25px !important;
+    background-color: rgba(236, 237, 239,0.3) !important;
+    padding: 20px !important;
+    color: black !important;
+    font-family: 'Times New Roman', Times, serif !important;
+    border: 1px dashed purple !important;
+  }
